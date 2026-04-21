@@ -5,46 +5,57 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Three Star Media</title>
+
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- css -->
+    <link rel="stylesheet" href="css/main.css">
 </head>
 
 <body>
 
 <!-- created by dinh ba son -->
 
+<!-- HEADER -->
 <header id="home">
+    <div class="wrapper">
 
-    <div>
-        <img src="images/logo.png" alt="Three Star Media logo">
+        <div>
+            <img src="images/logo.png" alt="logo">
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <form>
+            <input type="search" placeholder="Search">
+            <button type="submit">Search</button>
+        </form>
+
     </div>
-
-    <nav>
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About Us</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#team">Team</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-
-    <form>
-        <input type="search" placeholder="Search">
-        <button type="submit">Search</button>
-    </form>
-
 </header>
 
 <main>
 
 <!-- HERO -->
 <section>
-    <img src="images/main-banner.jpg" alt="main banner">
+    <img src="images/main-banner.jpg" alt="banner">
 
     <div>
         <h1>Welcome to Three Star Media</h1>
         <p>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-            Pellentesque vitae velit ex. Mauris dapibus risus quis suscipit vulputate.
+            Pellentesque vitae velit ex.
         </p>
         <a href="#contact">Connect with us</a>
     </div>
@@ -52,159 +63,188 @@
 
 <!-- ABOUT -->
 <section id="about">
+    <div class="wrapper">
 
-    <h2>About Us</h2>
+        <h2>About Us</h2>
 
-    <div>
-        <img src="images/about-us.jpg" alt="about us">
+        <div class="about-grid">
+
+            <div>
+                <img src="images/about-us.jpg" alt="about">
+            </div>
+
+            <div>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    Donec vel risus nec eros aliquet suscipit.
+                </p>
+
+                <p>
+                    Sed consequat, leo at facilisis feugiat,
+                    purus lorem ultrices orci.
+                </p>
+            </div>
+
+        </div>
+
     </div>
-
-    <div>
-        <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-            Donec vel risus nec eros aliquet suscipit. Praesent eget sem vitae.
-        </p>
-
-        <p>
-            Sed consequat, leo at facilisis feugiat, purus lorem ultrices orci,
-            vitae tincidunt elit justo nec elit.
-        </p>
-    </div>
-
 </section>
 
 <!-- SERVICES -->
 <section id="services">
+    <div class="wrapper">
 
-    <h2>Our Services</h2>
+        <h2>Our Services</h2>
 
-    <article>
-        <img src="images/digital.jpg" alt="digital">
-        <h3>Digital Transformation</h3>
-        <p>Lorem ipsum dolor sit amet.</p>
-        <a href="#">Digital Plans</a>
-    </article>
+        <div class="services-grid">
 
-    <article>
-        <img src="images/marketing.jpg" alt="marketing">
-        <h3>Marketing</h3>
-        <p>Lorem ipsum dolor sit amet.</p>
-        <a href="#">Marketing Plans</a>
-    </article>
+            <article>
+                <img src="images/digital.jpg" alt="digital">
+                <h3>Digital Transformation</h3>
+                <p>Lorem ipsum dolor sit amet.</p>
+                <a href="#">Digital Plans</a>
+            </article>
 
-    <article>
-        <img src="images/video.jpg" alt="video">
-        <h3>Video Production</h3>
-        <p>Lorem ipsum dolor sit amet.</p>
-        <a href="#">Video Plans</a>
-    </article>
+            <article>
+                <img src="images/marketing.jpg" alt="marketing">
+                <h3>Marketing</h3>
+                <p>Lorem ipsum dolor sit amet.</p>
+                <a href="#">Marketing Plans</a>
+            </article>
 
-    <article>
-        <img src="images/web.jpg" alt="web">
-        <h3>Web Development</h3>
-        <p>Lorem ipsum dolor sit amet.</p>
-        <a href="#">Web Plans</a>
-    </article>
+            <article>
+                <img src="images/video.jpg" alt="video">
+                <h3>Video Production</h3>
+                <p>Lorem ipsum dolor sit amet.</p>
+                <a href="#">Video Plans</a>
+            </article>
 
-    <article>
-        <img src="images/print.jpg" alt="print">
-        <h3>Print</h3>
-        <p>Lorem ipsum dolor sit amet.</p>
-        <a href="#">Print Plans</a>
-    </article>
+            <article>
+                <img src="images/web.jpg" alt="web">
+                <h3>Web Development</h3>
+                <p>Lorem ipsum dolor sit amet.</p>
+                <a href="#">Web Plans</a>
+            </article>
 
+            <article>
+                <img src="images/print.jpg" alt="print">
+                <h3>Print</h3>
+                <p>Lorem ipsum dolor sit amet.</p>
+                <a href="#">Print Plans</a>
+            </article>
+
+        </div>
+
+    </div>
 </section>
 
 <!-- VISION -->
 <section>
+    <div class="wrapper">
 
-    <img src="images/vision.jpg" alt="vision">
-
-    <div>
         <h2>Our Vision</h2>
         <p>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-            Sed ut perspiciatis unde omnis iste natus error sit voluptatem.
         </p>
         <a href="#">Learn More</a>
-    </div>
 
+    </div>
 </section>
 
 <!-- TEAM -->
 <section id="team">
+    <div class="wrapper">
 
-    <h2>Our Team</h2>
+        <h2>Our Team</h2>
 
-    <article>
-        <img src="images/john.jpg" alt="John Doe">
-        <h3>John Doe</h3>
-        <p>CEO and Co-owner</p>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-    </article>
+        <article>
+            <img src="images/john.jpg" alt="john">
+            <h3>John Doe</h3>
+            <p>CEO and Co-owner</p>
+            <p>Lorem ipsum dolor sit amet.</p>
+        </article>
 
-    <article>
-        <img src="images/bob.jpg" alt="Bob Smith">
-        <h3>Bob Smith</h3>
-        <p>Creative Director</p>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-    </article>
+        <article>
+            <img src="images/bob.jpg" alt="bob">
+            <h3>Bob Smith</h3>
+            <p>Creative Director</p>
+            <p>Lorem ipsum dolor sit amet.</p>
+        </article>
 
+    </div>
 </section>
 
 <!-- CONTACT -->
 <section id="contact">
+    <div class="wrapper">
 
-    <h2>Contact Us</h2>
+        <h2>Contact Us</h2>
 
-    <div>
-        <h3>Send us a message</h3>
+        <div class="contact-grid">
 
-        <form>
+            <!-- form -->
             <div>
-                <label for="name">Full Name</label>
-                <input type="text" id="name">
+                <h3>Send us a message</h3>
+
+                <form>
+                    <div>
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name">
+                    </div>
+
+                    <div>
+                        <label for="email">Email</label>
+                        <input type="email" id="email">
+                    </div>
+
+                    <div>
+                        <label for="message">Message</label>
+                        <textarea id="message"></textarea>
+                    </div>
+
+                    <button type="submit">Send</button>
+                </form>
             </div>
 
+            <!-- hours -->
             <div>
-                <label for="email">Email</label>
-                <input type="email" id="email">
+                <h3>Hours of operation</h3>
+
+                <table>
+                    <tr>
+                        <th>Days</th>
+                        <th>Hours</th>
+                    </tr>
+                    <tr>
+                        <td>Monday - Friday</td>
+                        <td>9 AM - 6 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Saturday - Sunday</td>
+                        <td>Closed</td>
+                    </tr>
+                </table>
             </div>
 
-            <div>
-                <label for="message">Message</label>
-                <textarea id="message"></textarea>
+            <!-- map -->
+            <div class="location-box">
+                <h3>Location</h3>
+
+                <iframe src="https://www.google.com/maps?q=Algonquin+College&output=embed"></iframe>
             </div>
 
-            <button type="submit">Send</button>
-        </form>
+        </div>
+
     </div>
-
-    <div>
-        <h3>Hours of operation</h3>
-
-        <table>
-            <tr>
-                <th>Days</th>
-                <th>Hours</th>
-            </tr>
-            <tr>
-                <td>Monday - Friday</td>
-                <td>9 AM - 6 PM</td>
-            </tr>
-            <tr>
-                <td>Saturday - Sunday</td>
-                <td>Closed</td>
-            </tr>
-        </table>
-    </div>
-
 </section>
 
 </main>
 
+<!-- FOOTER -->
 <footer>
-    <p>© Copyright Three Star Media, 2026</p>
+    <div class="wrapper">
+        <p>© Copyright Three Star Media, 2026</p>
+    </div>
 </footer>
 
 </body>
